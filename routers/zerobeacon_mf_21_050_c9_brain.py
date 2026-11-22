@@ -56,22 +56,22 @@ def brain_route(intent: str) -> dict:
 
 
 def brain_synaptic_fire(intent: str, threshold: float = 0.5) -> dict:
-    """Fire a synaptic decision: route if confidence exceeds threshold.
+    """Fire a synaptic decision: route if specificity meets the threshold.
 
     Called as m21.brain_synaptic_fire(intent=intent, threshold=threshold)
     from zerobeacon_mf_1000_main.py.
     """
     route = brain_route(intent)
-    # Confidence heuristic: longer, more specific intents score higher
-    confidence = min(1.0, len(intent) / 100.0 + 0.3)
-    fired = confidence >= threshold
+    # Specificity heuristic: longer, more specific intents score higher
+    specificity = min(1.0, len(intent) / 100.0 + 0.3)
+    fired = specificity >= threshold
     return {
         **route,
         "tool": "brain_synaptic_fire",
         "threshold": threshold,
-        "confidence": round(confidence, 4),
+        "specificity": round(specificity, 4),
         "fired": fired,
-        "decision": "routed" if fired else "held — confidence below threshold",
+        "decision": "routed" if fired else "held — specificity below threshold",
     }
 
 
@@ -86,7 +86,7 @@ def brain_get(intent: str = "route", threshold: float = 0.5):
 
 @router.post("/brain/fire")
 def brain_fire(intent: str = "route", threshold: float = 0.5):
-    """Synaptic fire: route only if confidence ≥ threshold."""
+    """Synaptic fire: route only if specificity ≥ threshold."""
     return brain_synaptic_fire(intent=intent, threshold=threshold)
 
 
