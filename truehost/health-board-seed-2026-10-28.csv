@@ -1,0 +1,30 @@
+# TrueHost health-board seed — Vast.ai outcomes, Oct 25-29 2026
+# Source: Gemma Measure box watches + Vast ticket draft. outcome codes:
+#   ssh_ready = ready marker read (BOX KIT) or SSH reached; tailnet_only = tailnet join, marker never readable;
+#   never_provisioned = stuck loading or stopped at rent, never joined; exited_early = exited before any staging.
+# Billed rates are blank where the watch record did not state them; do not fill from offer prices.
+# This is a local draft seed, not yet committed to pistus-theoria/nundin/truehost/.
+instance_id,gpu,location,host_id,billed_usd_per_hr,outcome,notes
+57753161,A100 SXM4 40GB,California,513108,,exited_early,exited twice ~20:48 PDT Oct 25
+57769603,A100 SXM4 40GB,Quebec,413997,,never_provisioned,stuck loading ~2h05m Oct 25-26
+57878731,A100 SXM4 40GB,US,410852,,never_provisioned,stuck loading ~3h23m Oct 26
+57904298,A100 SXM4 40GB,Slovenia,224078,,exited_early,exited ~3h15m Oct 26
+57922961,A100 SXM4 80GB,Czechia,60897,,exited_early,exited ~13 min after creation Oct 26
+57991491,A100 SXM4 40GB,Massachusetts,554156,,exited_early,exited ~2h01m Oct 27
+58004621,RTX 4090,Michigan,80586,,ssh_ready,reached SSH then exited ~35 min Oct 27
+58008596,RTX 4090,US,483833,,exited_early,exited ~4 min after creation Oct 27
+58050178,RTX 4090,,31849,,ssh_ready,BOX KIT tailnet join + ready marker all green; exited twice Oct 27
+58055662,RTX 4090,,136786,,tailnet_only,stuck loading ~90 min; tailnet join 00:33 PDT Oct 28 then exited 00:38
+58115634,RTX 4090,Poland,115630,0.4474,never_provisioned,stuck loading ~4.5h never joined; destroyed Oct 28
+58131375,RTX 4090,Vietnam,55116,0.4899,exited_early,exited; queued restart phoned home to tailnet late (~13:40 PDT Oct 28)
+58131377,RTX 4090,South Korea,37548,0.4689,exited_early,exited Oct 28
+58131382,RTX 4090,Texas,79986,0.52,exited_early,exited Oct 28
+58131386,RTX 4090,Bulgaria,108016,0.5541,exited_early,exited; queued restart phoned home to tailnet late (~13:32 PDT Oct 28)
+58147763,RTX 4090,Denmark,96841,0.4259,tailnet_only,running + tailnet then exited; marker never readable Oct 28
+58147767,RTX 4090,Japan,392559,0.5985,tailnet_only,brief revival ~14:42 then stopped 14:44; marker never readable Oct 28; above $0.55 cap
+58147768,RTX 4090,British Columbia,61966,0.5356,tailnet_only,running + tailnet then exited; marker never readable Oct 28
+58147771,RTX 4090,Finland,109053,0.5859,never_provisioned,stopped at rent; never joined Oct 28; above $0.55 cap
+58182856,RTX 4090,Australia,140293,,never_provisioned,container-start failure (CDI devices unresolvable); stopped at rent; never joined; destroyed ~19:53 PDT Oct 28; re-rolled to 58184426
+58184426,RTX 4090,Spain,763319,0.3756,exited_early,exited; stayed down after a restart; destroyed ~20:40 PDT Oct 28; re-roll of 58182856
+58189404,RTX 4090,Türkiye,39788,0.4289,never_provisioned,no promise by 20-min kill mark; destroyed ~20:51 PDT Oct 28; re-roll of 58184426
+58190636,RTX 4090,Virginia,,0.5904,ssh_ready,exited 6x overnight (20:53; 00:30; 01:06; 02:04; 03:30 PDT Oct 28-29); tailnet revivals 00:05 and 02:16; ready marker green at 02:16 (GPU/Drive/HF) then re-killed by host; destroyed on David's word Oct 29; above $0.55 cap

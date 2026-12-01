@@ -1,0 +1,571 @@
+{
+  "burned_hosts": [
+    "108016",
+    "109053",
+    "115630",
+    "136786",
+    "140293",
+    "224078",
+    "37548",
+    "392559",
+    "39788",
+    "410852",
+    "413997",
+    "483833",
+    "513108",
+    "55116",
+    "554156",
+    "60897",
+    "61966",
+    "763319",
+    "79986",
+    "96841"
+  ],
+  "generated_at": "2026-12-01 04:48:53 UTC",
+  "generated_unix": 1796100533.2439682,
+  "hosts": [
+    {
+      "attempts": 1,
+      "exit_rate": 1.0,
+      "exited_early": 1,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "108016",
+      "locations": [
+        "Bulgaria"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "109053",
+      "locations": [
+        "Finland"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 1,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "115630",
+      "locations": [
+        "Poland"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 1,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "136786",
+      "locations": [],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 1,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "140293",
+      "locations": [
+        "Australia"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 1,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 1.0,
+      "exited_early": 1,
+      "gpus": [
+        "A100 SXM4 40GB"
+      ],
+      "health_class": "BURNED",
+      "host_id": "224078",
+      "locations": [
+        "Slovenia"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "UNPROVEN",
+      "host_id": "31849",
+      "locations": [],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 1,
+      "success_rate": 1.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 1.0,
+      "exited_early": 1,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "37548",
+      "locations": [
+        "South Korea"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "392559",
+      "locations": [
+        "Japan"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 1,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "39788",
+      "locations": [
+        "T\u00fcrkiye"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 1,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "A100 SXM4 40GB"
+      ],
+      "health_class": "BURNED",
+      "host_id": "410852",
+      "locations": [
+        "US"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 1,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "A100 SXM4 40GB"
+      ],
+      "health_class": "BURNED",
+      "host_id": "413997",
+      "locations": [
+        "Quebec"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 1,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 1.0,
+      "exited_early": 1,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "483833",
+      "locations": [
+        "US"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 1.0,
+      "exited_early": 1,
+      "gpus": [
+        "A100 SXM4 40GB"
+      ],
+      "health_class": "BURNED",
+      "host_id": "513108",
+      "locations": [
+        "California"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 1.0,
+      "exited_early": 1,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "55116",
+      "locations": [
+        "Vietnam"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 1.0,
+      "exited_early": 1,
+      "gpus": [
+        "A100 SXM4 40GB"
+      ],
+      "health_class": "BURNED",
+      "host_id": "554156",
+      "locations": [
+        "Massachusetts"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 1.0,
+      "exited_early": 1,
+      "gpus": [
+        "A100 SXM4 80GB"
+      ],
+      "health_class": "BURNED",
+      "host_id": "60897",
+      "locations": [
+        "Czechia"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "61966",
+      "locations": [
+        "British Columbia"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 1,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 1.0,
+      "exited_early": 1,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "763319",
+      "locations": [
+        "Spain"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 1.0,
+      "exited_early": 1,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "79986",
+      "locations": [
+        "Texas"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "UNPROVEN",
+      "host_id": "80586",
+      "locations": [
+        "Michigan"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 1,
+      "success_rate": 1.0,
+      "tailnet_only": 0,
+      "tts": []
+    },
+    {
+      "attempts": 1,
+      "exit_rate": 0.0,
+      "exited_early": 0,
+      "gpus": [
+        "RTX 4090"
+      ],
+      "health_class": "BURNED",
+      "host_id": "96841",
+      "locations": [
+        "Denmark"
+      ],
+      "median_tts_seconds": null,
+      "never_provisioned": 0,
+      "ssh_ready": 0,
+      "success_rate": 0.0,
+      "tailnet_only": 1,
+      "tts": []
+    }
+  ],
+  "ledger_records": 41,
+  "ledger_tip": "7f85669cf826655b1f7b771f546ddb495e50a1b792f1b7f48be47de396242adb",
+  "record_kinds": {
+    "deploy": 1,
+    "kill_planned": 1,
+    "rent_planned": 1,
+    "rent_refused": 1,
+    "seed_import": 1,
+    "seed_outcome": 23,
+    "swarm_attempt": 3,
+    "swarm_run": 1,
+    "v0_complete": 1,
+    "vote": 4,
+    "watch": 4
+  },
+  "rent_plans": [
+    {
+      "brain_hash": "1980bd96b169f4b4",
+      "brain_id": "5b8d2863",
+      "dph_total": 0.4022222222222222,
+      "executed": false,
+      "fire": {
+        "fired": true,
+        "specificity": 1.0,
+        "threshold": 0.5
+      },
+      "gpu": "RTX 4090",
+      "health_class": "UNKNOWN",
+      "host_id": 302304,
+      "note": "dry-run only \u2014 no instance created",
+      "offer_id": 59665064,
+      "projected_day_spend": 10.46
+    }
+  ],
+  "swarm_attempts": [
+    {
+      "brain_cluster": "Brain-Router",
+      "brain_hash": "1980bd96b169f4b4",
+      "brain_id": "989ec915",
+      "decision": "would-rent (dry-run) \u2014 no instance created in v0",
+      "dph_total": 0.4022222222222222,
+      "fire": {
+        "decision": "routed",
+        "live_fired": true,
+        "local_fired": true,
+        "specificity": 1.0
+      },
+      "gpu": "RTX 4090",
+      "host_id": "302304",
+      "offer_id": 59665064,
+      "swarm_id": "swarm-1796014532"
+    },
+    {
+      "brain_cluster": "Brain-Router",
+      "brain_hash": "747e15d24d6e4f14",
+      "brain_id": "5c960ae0",
+      "decision": "would-rent (dry-run) \u2014 no instance created in v0",
+      "dph_total": 0.4044444444444444,
+      "fire": {
+        "decision": "routed",
+        "live_fired": true,
+        "local_fired": true,
+        "specificity": 1.0
+      },
+      "gpu": "RTX 4090",
+      "host_id": "508830",
+      "offer_id": 62343401,
+      "swarm_id": "swarm-1796014532"
+    },
+    {
+      "decision": "held \u2014 brain unreachable: Remote end closed connection without response",
+      "dph_total": 0.3940740740740741,
+      "gpu": "RTX 4090",
+      "host_id": "80586",
+      "offer_id": 27252598,
+      "swarm_id": "swarm-1796014532"
+    }
+  ],
+  "tallies": [
+    {
+      "no": [],
+      "outcome": "PASS",
+      "proposal": "kill-58190636",
+      "quorum_needed": 2,
+      "reason": "2 of 3 yes votes (quorum 2)",
+      "voters": [
+        "beacon",
+        "talitha",
+        "david"
+      ],
+      "votes": {
+        "beacon": "yes",
+        "talitha": "yes"
+      },
+      "yes": [
+        "beacon",
+        "talitha"
+      ]
+    },
+    {
+      "no": [
+        "david"
+      ],
+      "outcome": "FAIL",
+      "proposal": "rent-a100-test",
+      "quorum_needed": 2,
+      "reason": "David voted no (override)",
+      "voters": [
+        "beacon",
+        "talitha",
+        "david"
+      ],
+      "votes": {
+        "beacon": "yes",
+        "david": "no"
+      },
+      "yes": [
+        "beacon"
+      ]
+    }
+  ],
+  "totals": {
+    "attempts": 23,
+    "exited_early": 10,
+    "never_provisioned": 6,
+    "ssh_ready": 3,
+    "success_rate": 0.13043478260869565,
+    "tailnet_only": 4
+  }
+}
